@@ -1,0 +1,6 @@
+node_modules/
+allure-results/
+allure-report/
+a11y-report/
+.DS_Store
+_archive/
